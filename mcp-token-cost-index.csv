@@ -1,106 +1,243 @@
 server,slug,listing_url,tools,schema_tokens_cl100k,tokens_per_tool,write_capable_tools,auth_type,transport,status,tested_date
+Microsoft 365 MCP Server,softeria-ms-365-mcp-server,https://clauderules.net/mcp/softeria-ms-365-mcp-server,203,242247,1193.3,123,none,stdio,working,2026-12-22
+InDesign MCP Server,io-github-zachshallbetter-adobe-mcp-indesign,https://clauderules.net/mcp/io-github-zachshallbetter-adobe-mcp-indesign,423,178958,423.1,358,api_key,stdio,working,2026-12-22
 After Effects MCP Server,io-github-zachshallbetter-adobe-mcp-aftereffects,https://clauderules.net/mcp/io-github-zachshallbetter-adobe-mcp-aftereffects,164,56604,345.1,140,api_key,stdio,working,2026-12-22
+AnyForge,ai-anyforge-anyforge,https://clauderules.net/mcp/ai-anyforge-anyforge,223,51826,232.4,125,api_key,stdio,working,2026-12-22
+apple-icloud-mcp,io-github-chrischall-apple-icloud-mcp,https://clauderules.net/mcp/io-github-chrischall-apple-icloud-mcp,59,28316,479.9,22,api_key,stdio,working,2026-12-22
 Premiere Pro MCP Server,io-github-zachshallbetter-adobe-mcp-premiere,https://clauderules.net/mcp/io-github-zachshallbetter-adobe-mcp-premiere,96,26428,275.3,74,api_key,stdio,working,2026-12-22
+orcaslicer-mcp,io-github-maxellis-orcaslicer-mcp,https://clauderules.net/mcp/io-github-maxellis-orcaslicer-mcp,94,23460,249.6,58,api_key,stdio,working,2026-12-22
 firecrawl,com-mcparmory-firecrawl,https://clauderules.net/mcp/com-mcparmory-firecrawl,22,19678,894.5,3,none,stdio,working,2026-12-22
+Suno by Ace Data Cloud,io-github-acedatacloud-mcp-suno,https://clauderules.net/mcp/io-github-acedatacloud-mcp-suno,48,17589,366.4,28,api_key,stdio,working,2026-12-22
 ETABS MCP,io-github-moha2005269-etabs-mcp,https://clauderules.net/mcp/io-github-moha2005269-etabs-mcp,71,16372,230.6,46,none,stdio,working,2026-12-22
 Multisim MCP,io-github-yxy050208-multisim-mcp,https://clauderules.net/mcp/io-github-yxy050208-multisim-mcp,123,15764,128.2,43,api_key,stdio,working,2026-12-22
 mcp-server-chart,antv-mcp-server-chart,https://clauderules.net/mcp/antv-mcp-server-chart,25,12165,486.6,24,api_key,stdio,working,2026-12-22
 Firecrawl MCP Server,io-github-firecrawl-firecrawl-mcp-server,https://clauderules.net/mcp/io-github-firecrawl-firecrawl-mcp-server,26,11953,459.7,9,api_key,stdio,working,2026-12-22
+Desktop Commander,wonderwhy-er-desktopcommandermcp,https://clauderules.net/mcp/wonderwhy-er-desktopcommandermcp,25,9980,399.2,12,none,stdio,working,2026-12-22
 ahujasid/blender-mcp,ahujasid-blender-mcp,https://clauderules.net/mcp/ahujasid-blender-mcp,14,7878,562.7,7,none,stdio,working,2026-12-22
 x64dbg,io-github-bromoket-x64dbg,https://clauderules.net/mcp/io-github-bromoket-x64dbg,23,7255,315.4,6,api_key,stdio,working,2026-12-22
+Silica,io-github-simaanc-silica-eda,https://clauderules.net/mcp/io-github-simaanc-silica-eda,18,6869,381.6,8,none,stdio,working,2026-12-22
+AgentPhone,io-github-agentphone-ai-agentphone,https://clauderules.net/mcp/io-github-agentphone-ai-agentphone,28,6459,230.7,11,api_key,stdio,working,2026-12-22
 Openverse,io-github-pipeworx-io-openverse,https://clauderules.net/mcp/io-github-pipeworx-io-openverse,11,5997,545.2,0,none,remote-http,working,2026-12-22
+novaposhta,io-github-shopanaio-novaposhta,https://clauderules.net/mcp/io-github-shopanaio-novaposhta,50,5993,119.9,16,api_key,stdio,working,2026-12-22
 mobile-mcp,mobile-next-mobile-mcp,https://clauderules.net/mcp/mobile-next-mobile-mcp,35,5944,169.8,23,none,stdio,working,2026-12-22
 Midjourney,io-github-acedatacloud-mcp-midjourney,https://clauderules.net/mcp/io-github-acedatacloud-mcp-midjourney,16,5064,316.5,7,api_key,stdio,working,2026-12-22
+Colab-MCP (unofficial),io-github-amgallego8-colab-mcp,https://clauderules.net/mcp/io-github-amgallego8-colab-mcp,42,4446,105.9,22,api_key,stdio,working,2026-12-22
 KeyShot,io-github-lfoletti-keyshot-mcp,https://clauderules.net/mcp/io-github-lfoletti-keyshot-mcp,33,4210,127.6,19,none,stdio,working,2026-12-22
+Angel One,io-github-ameernoufil-angel-one,https://clauderules.net/mcp/io-github-ameernoufil-angel-one,32,4147,129.6,7,api_key,stdio,working,2026-12-22
+Scopus,io-github-anddrrew-scopus-mcp,https://clauderules.net/mcp/io-github-anddrrew-scopus-mcp,8,4143,517.9,0,api_key,stdio,working,2026-12-22
 Klavis-AI/YouTube,klavis-ai-youtube,https://clauderules.net/mcp/klavis-ai-youtube,25,3993,159.7,18,none,stdio,working,2026-12-22
 microsoft/playwright-mcp,microsoft-playwright-mcp,https://clauderules.net/mcp/microsoft-playwright-mcp,25,3993,159.7,18,none,stdio,working,2026-12-22
+Matryoshka Mind Map,io-github-nhorie-canal-mmm-mcp-server,https://clauderules.net/mcp/io-github-nhorie-canal-mmm-mcp-server,11,3623,329.4,1,none,stdio,working,2026-12-22
+macrofactor-mcp,io-github-nasseralbusaidi-macrofactor-mcp,https://clauderules.net/mcp/io-github-nasseralbusaidi-macrofactor-mcp,29,3482,120.1,6,api_key,stdio,working,2026-12-22
+HOI4 Agent Tools,io-github-klimpaskov-hoi4-agent-tools,https://clauderules.net/mcp/io-github-klimpaskov-hoi4-agent-tools,13,3457,265.9,1,none,stdio,working,2026-12-22
+musescore-mcp,io-github-chrischall-musescore-mcp,https://clauderules.net/mcp/io-github-chrischall-musescore-mcp,10,3061,306.1,6,api_key,stdio,working,2026-12-22
 Gretl MCP,io-github-ondrejlapes-gretl-mcp,https://clauderules.net/mcp/io-github-ondrejlapes-gretl-mcp,12,3006,250.5,4,api_key,stdio,working,2026-12-22
+kronan-mcp,io-github-sandsower-kronan-mcp,https://clauderules.net/mcp/io-github-sandsower-kronan-mcp,33,2857,86.6,9,api_key,stdio,working,2026-12-22
 wan-mcp,io-github-runapi-builder-wan-mcp,https://clauderules.net/mcp/io-github-runapi-builder-wan-mcp,9,2667,296.3,6,api_key,stdio,working,2026-12-22
+Cookidoo for Thermomix (unofficial),io-github-tobilektri-mcp-cookidoo,https://clauderules.net/mcp/io-github-tobilektri-mcp-cookidoo,12,2521,210.1,4,api_key,stdio,working,2026-12-22
+easyeda-pro-mcp,io-github-vlab-software-easyeda-pro-mcp,https://clauderules.net/mcp/io-github-vlab-software-easyeda-pro-mcp,19,2201,115.8,1,api_key,stdio,working,2026-12-22
 trackman-mcp,io-github-bjornj12-trackman-mcp,https://clauderules.net/mcp/io-github-bjornj12-trackman-mcp,12,1919,159.9,3,api_key,stdio,working,2026-12-22
+Memory,memory,https://clauderules.net/mcp/memory,9,1784,198.2,6,none,stdio,working,2026-12-22
 thunderbird-cli,io-github-vitalio-sh-thunderbird-cli,https://clauderules.net/mcp/io-github-vitalio-sh-thunderbird-cli,12,1751,145.9,5,api_key,stdio,working,2026-12-22
 Screaming Frog SEO Spider MCP Server (headless),io-github-bzsasson-screaming-frog-mcp,https://clauderules.net/mcp/io-github-bzsasson-screaming-frog-mcp,9,1691,187.9,3,api_key,stdio,working,2026-12-22
+IFC MCP,io-github-flinker-app-ifc-mcp,https://clauderules.net/mcp/io-github-flinker-app-ifc-mcp,5,1563,312.6,2,none,stdio,working,2026-12-22
 agent-infra/mcp-server-browser,agent-infra-mcp-server-browser,https://clauderules.net/mcp/agent-infra-mcp-server-browser,21,1552,73.9,1,none,stdio,working,2026-12-22
+midjourney-mcp,io-github-runapi-builder-midjourney-mcp,https://clauderules.net/mcp/io-github-runapi-builder-midjourney-mcp,10,1433,143.3,6,api_key,stdio,working,2026-12-22
 upstash/context7,upstash-context7,https://clauderules.net/mcp/upstash-context7,2,1218,609.0,0,api_key,stdio,working,2026-12-22
 水獭 AI 比价,xyz-shuita-ai-price,https://clauderules.net/mcp/xyz-shuita-ai-price,7,1175,167.9,0,none,stdio,working,2026-12-22
 reddit-mcp-buddy,karanb192-reddit-mcp-buddy,https://clauderules.net/mcp/karanb192-reddit-mcp-buddy,5,1135,227.0,0,none,stdio,working,2026-12-22
+fontpool,io-github-travisvaleri-fontpool,https://clauderules.net/mcp/io-github-travisvaleri-fontpool,3,922,307.3,1,none,stdio,working,2026-12-22
 Indian NSE Stock Insights,io-github-alokbarnwal-nse-public-mcp,https://clauderules.net/mcp/io-github-alokbarnwal-nse-public-mcp,12,864,72.0,0,none,remote-http,working,2026-12-22
 Awesome MCP Servers by punkpeye,awesome-mcp-servers-by-punkpeye,https://clauderules.net/mcp/awesome-mcp-servers-by-punkpeye,4,796,199.0,0,api_key,stdio,working,2026-12-22
+mcp-server,ilovevideoeditor-mcp-server-ppg2,https://clauderules.net/mcp/ilovevideoeditor-mcp-server-ppg2,10,750,75.0,3,api_key,stdio,working,2026-12-22
 mcp-reddit-search-thread-scraper,com-mambabuilt-mcp-reddit-search-thread-scraper,https://clauderules.net/mcp/com-mambabuilt-mcp-reddit-search-thread-scraper,1,688,688.0,0,api_key,stdio,working,2026-12-22
+Stremio MCP Server,io-github-netixc-stremio-mcp,https://clauderules.net/mcp/io-github-netixc-stremio-mcp,5,673,134.6,2,api_key,stdio,working,2026-12-22
 Firecrawl,io-github-pipeworx-io-firecrawl,https://clauderules.net/mcp/io-github-pipeworx-io-firecrawl,3,528,176.0,0,api_key,stdio,working,2026-12-22
 nuditok,com-nuditok-nuditok,https://clauderules.net/mcp/com-nuditok-nuditok,7,501,71.6,0,none,remote-http,working,2026-12-22
+Iran Software Downloads,io-github-sepehr071-iran-downloads-mcp,https://clauderules.net/mcp/io-github-sepehr071-iran-downloads-mcp,4,497,124.2,0,api_key,stdio,working,2026-12-22
+events-mcp,io-github-himanshusaleria-events-mcp,https://clauderules.net/mcp/io-github-himanshusaleria-events-mcp,3,460,153.3,0,none,stdio,working,2026-12-22
 OpenSCAD,io-github-fboldo-openscad-mcp-server,https://clauderules.net/mcp/io-github-fboldo-openscad-mcp-server,2,407,203.5,0,none,stdio,working,2026-12-22
+udacity-commit,io-github-qwertymuzaffar-udacity-commit,https://clauderules.net/mcp/io-github-qwertymuzaffar-udacity-commit,3,372,124.0,1,none,stdio,working,2026-12-22
 Pokemon,io-github-pipeworx-io-pokemon,https://clauderules.net/mcp/io-github-pipeworx-io-pokemon,4,329,82.2,0,api_key,stdio,working,2026-12-22
 browsermcp/mcp,browsermcp-mcp,https://clauderules.net/mcp/browsermcp-mcp,1,300,300.0,1,none,stdio,working,2026-12-22
+scribe,com-writulos-scribe,https://clauderules.net/mcp/com-writulos-scribe,2,281,140.5,2,api_key,stdio,working,2026-12-22
+nx-console,io-github-nrwl-nx-console,https://clauderules.net/mcp/io-github-nrwl-nx-console,2,183,91.5,0,none,stdio,working,2026-12-22
+Agoreum,xyz-agoreum-agoreum,https://clauderules.net/mcp/xyz-agoreum-agoreum,,,,,account,remote-http,auth_required,2026-12-22
 AI Plan Creator,com-aiplancreator-aiplancreator,https://clauderules.net/mcp/com-aiplancreator-aiplancreator,,,,,account,remote-http,auth_required,2026-12-22
+Buzzy App Builder,buzz-buzzy-builder-mcp,https://clauderules.net/mcp/buzz-buzzy-builder-mcp,,,,,account,remote-http,auth_required,2026-12-22
+Cuddler Platform,io-github-cuddlerai-platform,https://clauderules.net/mcp/io-github-cuddlerai-platform,,,,,account,remote-http,auth_required,2026-12-22
+Faceless,so-faceless-faceless,https://clauderules.net/mcp/so-faceless-faceless,,,,,account,remote-http,auth_required,2026-12-22
+Google Flights API,io-github-saulius876-lgtm-google-flights,https://clauderules.net/mcp/io-github-saulius876-lgtm-google-flights,,,,,account,remote-http,auth_required,2026-12-22
+Google Scholar,io-github-johnisanerd-google-scholar,https://clauderules.net/mcp/io-github-johnisanerd-google-scholar,,,,,account,remote-http,auth_required,2026-12-22
+mcp-server-vivino,io-github-mrbridgehq-mcp-server-vivino,https://clauderules.net/mcp/io-github-mrbridgehq-mcp-server-vivino,,,,,account,remote-http,auth_required,2026-12-22
+Nova Amazon MCP Server,io-novadata-amazon-seller,https://clauderules.net/mcp/io-novadata-amazon-seller,,,,,account,remote-http,auth_required,2026-12-22
+reddit-scraper,io-github-fashionmascherine-svg-reddit-scraper,https://clauderules.net/mcp/io-github-fashionmascherine-svg-reddit-scraper,,,,,account,remote-http,auth_required,2026-12-22
 SFX Engine,com-sfxengine-sfx-engine,https://clauderules.net/mcp/com-sfxengine-sfx-engine,,,,,account,remote-http,auth_required,2026-12-22
 Shorty AI Video Editor,com-shortyedit-shorty,https://clauderules.net/mcp/com-shortyedit-shorty,,,,,account,remote-http,auth_required,2026-12-22
-Cuddler Platform,io-github-cuddlerai-platform,https://clauderules.net/mcp/io-github-cuddlerai-platform,,,,,account,remote-http,auth_required,2026-12-22
 Tickertape India Stocks (Apify) - NSE/BSE fundamentals and screener,io-github-datadmon-tickertape-stocks-scraper,https://clauderules.net/mcp/io-github-datadmon-tickertape-stocks-scraper,,,,,account,remote-http,auth_required,2026-12-22
-reddit-scraper,io-github-fashionmascherine-svg-reddit-scraper,https://clauderules.net/mcp/io-github-fashionmascherine-svg-reddit-scraper,,,,,account,remote-http,auth_required,2026-12-22
-Nova Amazon MCP Server,io-novadata-amazon-seller,https://clauderules.net/mcp/io-novadata-amazon-seller,,,,,account,remote-http,auth_required,2026-12-22
 twinmotion,io-scanbimlabs-twinmotion,https://clauderules.net/mcp/io-scanbimlabs-twinmotion,,,,,account,remote-http,auth_required,2026-12-22
 Valmera — agentic AI video editor,io-valmera-video-editor,https://clauderules.net/mcp/io-valmera-video-editor,,,,,account,remote-http,auth_required,2026-12-22
-Faceless,so-faceless-faceless,https://clauderules.net/mcp/so-faceless-faceless,,,,,account,remote-http,auth_required,2026-12-22
-Agoreum,xyz-agoreum-agoreum,https://clauderules.net/mcp/xyz-agoreum-agoreum,,,,,account,remote-http,auth_required,2026-12-22
-OctoTrip Flights,app-octotrip-flights,https://clauderules.net/mcp/app-octotrip-flights,,,,,unknown,remote-http,failed,2026-12-22
+AI Manga & Anime Generator - Mangii MCP,ai-mangii-manga,https://clauderules.net/mcp/ai-mangii-manga,,,,,unknown,remote-http,failed,2026-12-22
+API Indonesia,id-apiindonesia-api-indonesia,https://clauderules.net/mcp/id-apiindonesia-api-indonesia,,,,,unknown,remote-http,failed,2026-12-22
+Apple Mail,io-github-mgcrea-mcp-apple-mail,https://clauderules.net/mcp/io-github-mgcrea-mcp-apple-mail,,,,,api_key,stdio,failed,2026-12-22
+ArcadeDB MCP Server,arcadedata-arcadedb,https://clauderules.net/mcp/arcadedata-arcadedb,,,,,unknown,,failed,2026-12-22
+ATI Lab,io-atilab-mcp,https://clauderules.net/mcp/io-atilab-mcp,,,,,unknown,remote-http,failed,2026-12-22
+Atoll,com-atollhq-atoll,https://clauderules.net/mcp/com-atollhq-atoll,,,,,unknown,remote-http,failed,2026-12-22
 Awesome MCP Servers by wong2,awesome-mcp-servers-by-wong2,https://clauderules.net/mcp/awesome-mcp-servers-by-wong2,,,,,unknown,stdio,failed,2026-12-22
 awslabs/mcp,awslabs-mcp,https://clauderules.net/mcp/awslabs-mcp,,,,,api_key,stdio,failed,2026-12-22
-MinutaIA: Pesquisa Jurídica,br-com-minutaia-pesquisa-juridica,https://clauderules.net/mcp/br-com-minutaia-pesquisa-juridica,,,,,unknown,remote-http,failed,2026-12-22
-bram2w/baserow,bram2w-baserow,https://clauderules.net/mcp/bram2w-baserow,,,,,unknown,stdio,failed,2026-12-22
-C# MCP SDK,c-mcp-sdk,https://clauderules.net/mcp/c-mcp-sdk,,,,,unknown,stdio,failed,2026-12-22
-Atoll,com-atollhq-atoll,https://clauderules.net/mcp/com-atollhq-atoll,,,,,unknown,remote-http,failed,2026-12-22
+Azeroth DB: WoW Forever,wiki-wowdb-mcp,https://clauderules.net/mcp/wiki-wowdb-mcp,,,,,unknown,remote-http,failed,2026-12-22
+basalt,io-github-basalt-run-basalt,https://clauderules.net/mcp/io-github-basalt-run-basalt,,,,,unknown,remote-http,failed,2026-12-22
+BasePic,com-basepic-basepic,https://clauderules.net/mcp/com-basepic-basepic,,,,,unknown,remote-http,failed,2026-12-22
+benborla29/mcp-server-mysql,benborla29-mcp-server-mysql,https://clauderules.net/mcp/benborla29-mcp-server-mysql,,,,,api_key,stdio,failed,2026-12-22
 Blender Bridge,com-blenderbridge-blender-bridge,https://clauderules.net/mcp/com-blenderbridge-blender-bridge,,,,,unknown,remote-http,failed,2026-12-22
-OpeningsFirst,com-openingsfirst-jobs,https://clauderules.net/mcp/com-openingsfirst-jobs,,,,,unknown,remote-http,failed,2026-12-22
-india-real-estate-mcp,com-themineworks-india-real-estate-mcp,https://clauderules.net/mcp/com-themineworks-india-real-estate-mcp,,,,,unknown,remote-http,failed,2026-12-22
-uplika,com-uplika-uplika,https://clauderules.net/mcp/com-uplika-uplika,,,,,unknown,remote-http,failed,2026-12-22
+Bookipi,io-github-bookipi-group-bookipi,https://clauderules.net/mcp/io-github-bookipi-group-bookipi,,,,,unknown,remote-http,failed,2026-12-22
+bram2w/baserow,bram2w-baserow,https://clauderules.net/mcp/bram2w-baserow,,,,,unknown,stdio,failed,2026-12-22
+BRANCO - Droit français,fr-juan-branco-branco,https://clauderules.net/mcp/fr-juan-branco-branco,,,,,unknown,remote-http,failed,2026-12-22
+C# MCP SDK,c-mcp-sdk,https://clauderules.net/mcp/c-mcp-sdk,,,,,unknown,stdio,failed,2026-12-22
+Channable MCP by usefulapi,io-usefulapi-channable,https://clauderules.net/mcp/io-usefulapi-channable,,,,,unknown,remote-http,failed,2026-12-22
+CLAIM — AI Agent Huddle,io-github-londoncoding-claim,https://clauderules.net/mcp/io-github-londoncoding-claim,,,,,unknown,remote-http,failed,2026-12-22
+Clip Studio MCP,ai-clipstudio-mcp,https://clauderules.net/mcp/ai-clipstudio-mcp,,,,,unknown,remote-http,failed,2026-12-22
+CNN Fear & Greed Index,io-github-wildsurfer-cnnfag,https://clauderules.net/mcp/io-github-wildsurfer-cnnfag,,,,,unknown,,failed,2026-12-22
+Codex Reset Tracker,dev-tokenusage-codex,https://clauderules.net/mcp/dev-tokenusage-codex,,,,,unknown,remote-http,failed,2026-12-22
+ComfyUI MCP,io-github-germaniu-comfyui-mcp,https://clauderules.net/mcp/io-github-germaniu-comfyui-mcp,,,,,unknown,,failed,2026-12-22
+crypto-casinos,io-github-cryptoplayer-crypto-casinos,https://clauderules.net/mcp/io-github-cryptoplayer-crypto-casinos,,,,,unknown,remote-http,failed,2026-12-22
 crystaldba/postgres-mcp,crystaldba-postgres-mcp,https://clauderules.net/mcp/crystaldba-postgres-mcp,,,,,api_key,stdio,failed,2026-12-22
-Inbox Zero,elie222-inbox-zero,https://clauderules.net/mcp/elie222-inbox-zero,,,,,unknown,remote-http,failed,2026-12-22
+DalalOS: Indian Stock Market Research (NSE/BSE),in-dalalos-mcp,https://clauderules.net/mcp/in-dalalos-mcp,,,,,unknown,remote-http,failed,2026-12-22
+Distinctful,com-distinctful-distinctful,https://clauderules.net/mcp/com-distinctful-distinctful,,,,,unknown,remote-http,failed,2026-12-22
+dpdp-compliance,io-openproof-dpdp-compliance,https://clauderules.net/mcp/io-openproof-dpdp-compliance,,,,,unknown,remote-http,failed,2026-12-22
+ebay-sold-listings,com-compsapi-ebay-sold-listings,https://clauderules.net/mcp/com-compsapi-ebay-sold-listings,,,,,unknown,remote-http,failed,2026-12-22
+elasticsearch-mcp-server,cr7258-elasticsearch-mcp-server,https://clauderules.net/mcp/cr7258-elasticsearch-mcp-server,,,,,api_key,stdio,failed,2026-12-22
+"eroq — AI video, images, voice and music",ai-eroq-eroq,https://clauderules.net/mcp/ai-eroq-eroq,,,,,unknown,remote-http,failed,2026-12-22
+Everloot: WoW Forever data,app-everloot-knowledge,https://clauderules.net/mcp/app-everloot-knowledge,,,,,unknown,remote-http,failed,2026-12-22
 exa,exa-labs-exa-mcp-server,https://clauderules.net/mcp/exa-labs-exa-mcp-server,,,,,unknown,remote-http,failed,2026-12-22
 executeautomation/playwright-mcp-server,executeautomation-playwright-mcp-server,https://clauderules.net/mcp/executeautomation-playwright-mcp-server,,,,,api_key,stdio,failed,2026-12-22
 eyaltoledano/claude-task-master,eyaltoledano-claude-task-master,https://clauderules.net/mcp/eyaltoledano-claude-task-master,,,,,api_key,stdio,failed,2026-12-22
 FastAPI to MCP auto generator,fastapi-to-mcp-auto-generator,https://clauderules.net/mcp/fastapi-to-mcp-auto-generator,,,,,unknown,stdio,failed,2026-12-22
 FastMCP,fastmcp,https://clauderules.net/mcp/fastmcp,,,,,unknown,stdio,failed,2026-12-22
-GitHub,github-github-mcp-server,https://clauderules.net/mcp/github-github-mcp-server,,,,,unknown,stdio,failed,2026-12-22
+Fiber AI,ai-fiber-mcp,https://clauderules.net/mcp/ai-fiber-mcp,,,,,unknown,remote-http,failed,2026-12-22
 Figma-Context-MCP,glips-figma-context-mcp,https://clauderules.net/mcp/glips-figma-context-mcp,,,,,api_key,stdio,failed,2026-12-22
+FilingDelta,xyz-filingdelta-filingdelta,https://clauderules.net/mcp/xyz-filingdelta-filingdelta,,,,,unknown,remote-http,failed,2026-12-22
+Firecrawl Alternative Stealth MCP,io-github-ansarii-firecrawl-stealth-mcp,https://clauderules.net/mcp/io-github-ansarii-firecrawl-stealth-mcp,,,,,unknown,remote-http,failed,2026-12-22
+Flaim Fantasy,app-flaim-mcp,https://clauderules.net/mcp/app-flaim-mcp,,,,,unknown,remote-http,failed,2026-12-22
+FLORA,ai-flora-flora,https://clauderules.net/mcp/ai-flora-flora,,,,,unknown,remote-http,failed,2026-12-22
+Flutter MCP Toolkit,io-github-arenukvern-flutter-mcp-toolkit,https://clauderules.net/mcp/io-github-arenukvern-flutter-mcp-toolkit,,,,,unknown,,failed,2026-12-22
+Font Lab,io-github-jmg698-font-lab,https://clauderules.net/mcp/io-github-jmg698-font-lab,,,,,unknown,stdio,failed,2026-12-22
+Garmin — MissingMCP,com-missingmcp-garmin,https://clauderules.net/mcp/com-missingmcp-garmin,,,,,unknown,remote-http,failed,2026-12-22
+GB Studio MCP Server,io-github-eoinjordan-gbstudio-claude-mcp,https://clauderules.net/mcp/io-github-eoinjordan-gbstudio-claude-mcp,,,,,api_key,stdio,failed,2026-12-22
+gemini-mcp,io-github-rlabs-inc-gemini-mcp,https://clauderules.net/mcp/io-github-rlabs-inc-gemini-mcp,,,,,api_key,stdio,failed,2026-12-22
+Gessa: game asset generation for AI agents,ai-gessa-mcp-server,https://clauderules.net/mcp/ai-gessa-mcp-server,,,,,api_key,stdio,failed,2026-12-22
+GitHub,github-github-mcp-server,https://clauderules.net/mcp/github-github-mcp-server,,,,,unknown,,failed,2026-12-22
 Go MCP SDK,go-mcp-sdk,https://clauderules.net/mcp/go-mcp-sdk,,,,,unknown,stdio,failed,2026-12-22
-MCP Toolbox for Databases,googleapis-genai-toolbox,https://clauderules.net/mcp/googleapis-genai-toolbox,,,,,unknown,stdio,failed,2026-12-22
+Google Ads MCP Server,io-github-cesteral-gads-mcp,https://clauderules.net/mcp/io-github-cesteral-gads-mcp,,,,,unknown,stdio,failed,2026-12-22
+GrabFood MCP (via SEA MCP),io-github-seamcp-grabfood,https://clauderules.net/mcp/io-github-seamcp-grabfood,,,,,unknown,remote-http,failed,2026-12-22
+GrowBlocks Dev Kit,xyz-growblocks-growblocks,https://clauderules.net/mcp/xyz-growblocks-growblocks,,,,,unknown,stdio,failed,2026-12-22
+gw2-mcp,io-github-mrfentmen-gw2-mcp,https://clauderules.net/mcp/io-github-mrfentmen-gw2-mcp,,,,,unknown,stdio,failed,2026-12-22
+Headcount Labs,com-headcountlabs-jobs,https://clauderules.net/mcp/com-headcountlabs-jobs,,,,,unknown,remote-http,failed,2026-12-22
 Higress MCP Server Hosting,higress-mcp-server-hosting,https://clauderules.net/mcp/higress-mcp-server-hosting,,,,,unknown,stdio,failed,2026-12-22
+Huntay AzerTürk,com-huntayazerturk-assistant,https://clauderules.net/mcp/com-huntayazerturk-assistant,,,,,unknown,remote-http,failed,2026-12-22
+Iconic CLS,com-iconiccls-reserve,https://clauderules.net/mcp/com-iconiccls-reserve,,,,,unknown,remote-http,failed,2026-12-22
 idosal/git-mcp,idosal-git-mcp,https://clauderules.net/mcp/idosal-git-mcp,,,,,unknown,stdio,failed,2026-12-22
 iMessage History,io-github-anipotts-imessage-mcp,https://clauderules.net/mcp/io-github-anipotts-imessage-mcp,,,,,api_key,stdio,failed,2026-12-22
-Firecrawl Alternative Stealth MCP,io-github-ansarii-firecrawl-stealth-mcp,https://clauderules.net/mcp/io-github-ansarii-firecrawl-stealth-mcp,,,,,unknown,remote-http,failed,2026-12-22
-Bookipi,io-github-bookipi-group-bookipi,https://clauderules.net/mcp/io-github-bookipi-group-bookipi,,,,,unknown,remote-http,failed,2026-12-22
-Google Ads MCP Server,io-github-cesteral-gads-mcp,https://clauderules.net/mcp/io-github-cesteral-gads-mcp,,,,,unknown,stdio,failed,2026-12-22
-GB Studio MCP Server,io-github-eoinjordan-gbstudio-claude-mcp,https://clauderules.net/mcp/io-github-eoinjordan-gbstudio-claude-mcp,,,,,api_key,stdio,failed,2026-12-22
-ComfyUI MCP,io-github-germaniu-comfyui-mcp,https://clauderules.net/mcp/io-github-germaniu-comfyui-mcp,,,,,api_key,stdio,failed,2026-12-22
-HOI4 Agent Tools,io-github-klimpaskov-hoi4-agent-tools,https://clauderules.net/mcp/io-github-klimpaskov-hoi4-agent-tools,,,,,unknown,stdio,failed,2026-12-22
-WhatsApp Web MCP Server,io-github-mario-andreschak-mcp-whatsapp-web,https://clauderules.net/mcp/io-github-mario-andreschak-mcp-whatsapp-web,,,,,api_key,stdio,failed,2026-12-22
-Obscura MCP,io-github-metadrama-obscura-mcp,https://clauderules.net/mcp/io-github-metadrama-obscura-mcp,,,,,unknown,stdio,failed,2026-12-22
-Apple Mail,io-github-mgcrea-mcp-apple-mail,https://clauderules.net/mcp/io-github-mgcrea-mcp-apple-mail,,,,,api_key,stdio,failed,2026-12-22
+ImgVX AI,com-imgvx-imgvx-ai,https://clauderules.net/mcp/com-imgvx-imgvx-ai,,,,,unknown,remote-http,failed,2026-12-22
+Inbox Zero,elie222-inbox-zero,https://clauderules.net/mcp/elie222-inbox-zero,,,,,unknown,remote-http,failed,2026-12-22
+india-real-estate-mcp,com-themineworks-india-real-estate-mcp,https://clauderules.net/mcp/com-themineworks-india-real-estate-mcp,,,,,unknown,remote-http,failed,2026-12-22
+Indian Railways IRCTC,ai-saifs-indian-railways-irctc,https://clauderules.net/mcp/ai-saifs-indian-railways-irctc,,,,,unknown,remote-http,failed,2026-12-22
+InfySVG — Free SVG Clipart,com-infysvg-svg-clipart,https://clauderules.net/mcp/com-infysvg-svg-clipart,,,,,unknown,remote-http,failed,2026-12-22
+Jabbertoon cartoon studio,com-jabbertoon-cartoon-studio,https://clauderules.net/mcp/com-jabbertoon-cartoon-studio,,,,,unknown,remote-http,failed,2026-12-22
 Jacobian,io-github-morluto-jacobian,https://clauderules.net/mcp/io-github-morluto-jacobian,,,,,unknown,stdio,failed,2026-12-22
-openverse-mcp,io-github-mrfentmen-openverse-mcp,https://clauderules.net/mcp/io-github-mrfentmen-openverse-mcp,,,,,unknown,stdio,failed,2026-12-22
-reddit-mcp,io-github-mrfentmen-reddit-mcp,https://clauderules.net/mcp/io-github-mrfentmen-reddit-mcp,,,,,unknown,stdio,failed,2026-12-22
-removebackground.dev,io-github-youtube-transcript-dev-removebackground,https://clauderules.net/mcp/io-github-youtube-transcript-dev-removebackground,,,,,unknown,remote-http,failed,2026-12-22
-Twinmotion MCP,io-scanbimlabs-twinmotion-mcp,https://clauderules.net/mcp/io-scanbimlabs-twinmotion-mcp,,,,,unknown,remote-http,failed,2026-12-22
-reddit-research-mcp,king-of-the-grackles-reddit-research-mcp,https://clauderules.net/mcp/king-of-the-grackles-reddit-research-mcp,,,,,unknown,stdio,failed,2026-12-22
+Jetpost,com-jetpost-jetpost,https://clauderules.net/mcp/com-jetpost-jetpost,,,,,unknown,remote-http,failed,2026-12-22
+JooVoice,com-joovoice-joovoice,https://clauderules.net/mcp/com-joovoice-joovoice,,,,,unknown,remote-http,failed,2026-12-22
+Kaseya BMS,io-github-wyre-technology-kaseya-bms-mcp,https://clauderules.net/mcp/io-github-wyre-technology-kaseya-bms-mcp,,,,,api_key,,failed,2026-12-22
+KongMing Growth MCP,io-github-kongming-ai-mcp-server,https://clauderules.net/mcp/io-github-kongming-ai-mcp-server,,,,,unknown,remote-http,failed,2026-12-22
 LaurieWired/GhidraMCP,lauriewired-ghidramcp,https://clauderules.net/mcp/lauriewired-ghidramcp,,,,,unknown,stdio,failed,2026-12-22
-lharries/whatsapp-mcp,lharries-whatsapp-mcp,https://clauderules.net/mcp/lharries-whatsapp-mcp,,,,,unknown,stdio,failed,2026-12-22
+lharries/whatsapp-mcp,lharries-whatsapp-mcp,https://clauderules.net/mcp/lharries-whatsapp-mcp,,,,,unknown,,failed,2026-12-22
+Lottery Numbers,com-drawstoday-lottery-numbers,https://clauderules.net/mcp/com-drawstoday-lottery-numbers,,,,,unknown,remote-http,failed,2026-12-22
+lucent,io-github-beepboop2025-lucent,https://clauderules.net/mcp/io-github-beepboop2025-lucent,,,,,unknown,,failed,2026-12-22
+Lupa — local file search for your Mac,io-github-under71-lupa-mcp,https://clauderules.net/mcp/io-github-under71-lupa-mcp,,,,,unknown,stdio,failed,2026-12-22
+Magnific,io-github-mcp-dir-magnific-mcp,https://clauderules.net/mcp/io-github-mcp-dir-magnific-mcp,,,,,unknown,remote-http,failed,2026-12-22
+Magnificent Jobs,com-magnificentjobs-jobs,https://clauderules.net/mcp/com-magnificentjobs-jobs,,,,,unknown,remote-http,failed,2026-12-22
+Maya MCP,io-github-gimbalgoats-maya-mcp,https://clauderules.net/mcp/io-github-gimbalgoats-maya-mcp,,,,,unknown,stdio,failed,2026-12-22
+mberg/kokoro-tts-mcp,mberg-kokoro-tts-mcp,https://clauderules.net/mcp/mberg-kokoro-tts-mcp,,,,,api_key,stdio,failed,2026-12-22
+MCP Toolbox for Databases,googleapis-genai-toolbox,https://clauderules.net/mcp/googleapis-genai-toolbox,,,,,unknown,,failed,2026-12-22
 MCP-Agent,mcp-agent,https://clauderules.net/mcp/mcp-agent,,,,,api_key,stdio,failed,2026-12-22
+mcp-grafana,grafana-mcp-grafana,https://clauderules.net/mcp/grafana-mcp-grafana,,,,,api_key,,failed,2026-12-22
+mcp-kokoro-tts,io-github-mrfqcentic-mcp-kokoro-tts,https://clauderules.net/mcp/io-github-mrfqcentic-mcp-kokoro-tts,,,,,unknown,stdio,failed,2026-12-22
+mcp-pymupdf,io-github-penny4nonsense-mcp-pymupdf,https://clauderules.net/mcp/io-github-penny4nonsense-mcp-pymupdf,,,,,unknown,stdio,failed,2026-12-22
+MCPTube,org-dunamistech-mcptube,https://clauderules.net/mcp/org-dunamistech-mcptube,,,,,unknown,remote-http,failed,2026-12-22
 mediar-ai/screenpipe,mediar-ai-screenpipe,https://clauderules.net/mcp/mediar-ai-screenpipe,,,,,unknown,stdio,failed,2026-12-22
 mickaelkerjean/filestash,mickaelkerjean-filestash,https://clauderules.net/mcp/mickaelkerjean-filestash,,,,,unknown,stdio,failed,2026-12-22
 microsoft/markitdown,microsoft-markitdown,https://clauderules.net/mcp/microsoft-markitdown,,,,,unknown,stdio,failed,2026-12-22
 mindsdb/mindsdb,mindsdb-mindsdb,https://clauderules.net/mcp/mindsdb-mindsdb,,,,,unknown,stdio,failed,2026-12-22
+MinutaIA: Pesquisa Jurídica,br-com-minutaia-pesquisa-juridica,https://clauderules.net/mcp/br-com-minutaia-pesquisa-juridica,,,,,unknown,remote-http,failed,2026-12-22
 mrexodia/ida-pro-mcp,mrexodia-ida-pro-mcp,https://clauderules.net/mcp/mrexodia-ida-pro-mcp,,,,,unknown,stdio,failed,2026-12-22
+multi-gmail-mcp,io-github-gx-55-multi-gmail-mcp,https://clauderules.net/mcp/io-github-gx-55-multi-gmail-mcp,,,,,api_key,stdio,failed,2026-12-22
 netdata/netdata#Netdata,netdata-netdata-netdata,https://clauderules.net/mcp/netdata-netdata-netdata,,,,,unknown,stdio,failed,2026-12-22
-Serena MCP: the IDE for your agent,oraios-serena,https://clauderules.net/mcp/oraios-serena,,,,,unknown,stdio,failed,2026-12-22
+NSFW Image Detector,io-github-bookyo-nsfw-image-detector,https://clauderules.net/mcp/io-github-bookyo-nsfw-image-detector,,,,,unknown,remote-http,failed,2026-12-22
+Obscura MCP,io-github-metadrama-obscura-mcp,https://clauderules.net/mcp/io-github-metadrama-obscura-mcp,,,,,unknown,stdio,failed,2026-12-22
+OctoTrip Flights,app-octotrip-flights,https://clauderules.net/mcp/app-octotrip-flights,,,,,unknown,remote-http,failed,2026-12-22
+Omnia Exchange,com-lmax-omnia-exchange,https://clauderules.net/mcp/com-lmax-omnia-exchange,,,,,unknown,remote-http,failed,2026-12-22
+OpeningsFirst,com-openingsfirst-jobs,https://clauderules.net/mcp/com-openingsfirst-jobs,,,,,unknown,remote-http,failed,2026-12-22
+openverse-mcp,io-github-mrfentmen-openverse-mcp,https://clauderules.net/mcp/io-github-mrfentmen-openverse-mcp,,,,,unknown,stdio,failed,2026-12-22
+OSS Snowflake MCP Server,snowflake-labs-mcp,https://clauderules.net/mcp/snowflake-labs-mcp,,,,,api_key,stdio,failed,2026-12-22
+osu! MCP,io-github-osyanne-osu-mcp,https://clauderules.net/mcp/io-github-osyanne-osu-mcp,,,,,api_key,stdio,failed,2026-12-22
+Otto,gg-doti-otto,https://clauderules.net/mcp/gg-doti-otto,,,,,unknown,remote-http,failed,2026-12-22
+paseo,ai-augmentev-paseo,https://clauderules.net/mcp/ai-augmentev-paseo,,,,,unknown,remote-http,failed,2026-12-22
 PipedreamHQ/pipedream,pipedreamhq-pipedream,https://clauderules.net/mcp/pipedreamhq-pipedream,,,,,unknown,stdio,failed,2026-12-22
+PLAXIS,io-github-yixuanzhong-plaxis-mcp,https://clauderules.net/mcp/io-github-yixuanzhong-plaxis-mcp,,,,,unknown,stdio,failed,2026-12-22
+PPN Hub — public APIs over MCP,com-ppn-hub-ppn-hub,https://clauderules.net/mcp/com-ppn-hub-ppn-hub,,,,,unknown,remote-http,failed,2026-12-22
+Prometheus MCP Server,pab1it0-prometheus-mcp-server,https://clauderules.net/mcp/pab1it0-prometheus-mcp-server,,,,,api_key,,failed,2026-12-22
+Proxmox VE MCP Server,io-github-samik081-mcp-pve,https://clauderules.net/mcp/io-github-samik081-mcp-pve,,,,,api_key,stdio,failed,2026-12-22
 pydantic/pydantic-ai/mcp-run-python,pydantic-pydantic-ai-mcp-run-python,https://clauderules.net/mcp/pydantic-pydantic-ai-mcp-run-python,,,,,unknown,stdio,failed,2026-12-22
 Python MCP SDK,python-mcp-sdk,https://clauderules.net/mcp/python-mcp-sdk,,,,,unknown,stdio,failed,2026-12-22
+qc-mcp,uk-quickcloud-qc-mcp,https://clauderules.net/mcp/uk-quickcloud-qc-mcp,,,,,api_key,stdio,failed,2026-12-22
+Quran Gallery MCP,com-qurangallery-mcp,https://clauderules.net/mcp/com-qurangallery-mcp,,,,,unknown,remote-http,failed,2026-12-22
+reddit-mcp,io-github-mrfentmen-reddit-mcp,https://clauderules.net/mcp/io-github-mrfentmen-reddit-mcp,,,,,unknown,stdio,failed,2026-12-22
+reddit-research-mcp,king-of-the-grackles-reddit-research-mcp,https://clauderules.net/mcp/king-of-the-grackles-reddit-research-mcp,,,,,unknown,stdio,failed,2026-12-22
+RemoShift Remote Jobs,com-remoshift-jobs,https://clauderules.net/mcp/com-remoshift-jobs,,,,,unknown,remote-http,failed,2026-12-22
+Remotion-Factory,io-github-evozim-render-stream,https://clauderules.net/mcp/io-github-evozim-render-stream,,,,,unknown,remote-http,failed,2026-12-22
+removebackground.dev,io-github-youtube-transcript-dev-removebackground,https://clauderules.net/mcp/io-github-youtube-transcript-dev-removebackground,,,,,unknown,remote-http,failed,2026-12-22
+repoport,io-github-cloudcorprecords-repoport,https://clauderules.net/mcp/io-github-cloudcorprecords-repoport,,,,,unknown,stdio,failed,2026-12-22
+RoTerminal,co-roterminal-roterminal,https://clauderules.net/mcp/co-roterminal-roterminal,,,,,unknown,remote-http,failed,2026-12-22
+SAGA,app-thesaga-saga,https://clauderules.net/mcp/app-thesaga-saga,,,,,unknown,remote-http,failed,2026-12-22
+SAS Viya,io-github-sassoftware-sas-mcp-server,https://clauderules.net/mcp/io-github-sassoftware-sas-mcp-server,,,,,unknown,,failed,2026-12-22
+scopus,io-github-smaboundless-scopus,https://clauderules.net/mcp/io-github-smaboundless-scopus,,,,,api_key,stdio,failed,2026-12-22
+scopus-mcp,io-github-qwe4559999-scopus-mcp,https://clauderules.net/mcp/io-github-qwe4559999-scopus-mcp,,,,,api_key,stdio,failed,2026-12-22
+Serena MCP: the IDE for your agent,oraios-serena,https://clauderules.net/mcp/oraios-serena,,,,,unknown,stdio,failed,2026-12-22
 skill-seekers/Skill_Seekers,skill-seekers-skill-seekers,https://clauderules.net/mcp/skill-seekers-skill-seekers,,,,,api_key,stdio,failed,2026-12-22
-OSS Snowflake MCP Server,snowflake-labs-mcp,https://clauderules.net/mcp/snowflake-labs-mcp,,,,,api_key,stdio,failed,2026-12-22
+SofortFax (KI-Fax-Credits),de-sofortfax-fax-credits,https://clauderules.net/mcp/de-sofortfax-fax-credits,,,,,unknown,remote-http,failed,2026-12-22
 sooperset/mcp-atlassian,sooperset-mcp-atlassian,https://clauderules.net/mcp/sooperset-mcp-atlassian,,,,,api_key,stdio,failed,2026-12-22
+sounds,com-sfxmint-sounds,https://clauderules.net/mcp/com-sfxmint-sounds,,,,,unknown,remote-http,failed,2026-12-22
+Soundza,com-soundza-soundza,https://clauderules.net/mcp/com-soundza-soundza,,,,,unknown,remote-http,failed,2026-12-22
+StoriesFly: Instagram and TikTok data,com-storiesfly-mcp,https://clauderules.net/mcp/com-storiesfly-mcp,,,,,unknown,remote-http,failed,2026-12-22
+strata,io-github-agenerationforwordz-tech-strata,https://clauderules.net/mcp/io-github-agenerationforwordz-tech-strata,,,,,api_key,stdio,failed,2026-12-22
+Strix,ai-strix-strix,https://clauderules.net/mcp/ai-strix-strix,,,,,unknown,remote-http,failed,2026-12-22
+Sunbird AI,ai-sunbird-sunbird-mcp,https://clauderules.net/mcp/ai-sunbird-sunbird-mcp,,,,,unknown,remote-http,failed,2026-12-22
+SuperPandit Kundli,com-superpandit-kundli,https://clauderules.net/mcp/com-superpandit-kundli,,,,,unknown,remote-http,failed,2026-12-22
+Taiwan TDX transport,io-github-amangeldievkuu-tdx-taiwan-mcp,https://clauderules.net/mcp/io-github-amangeldievkuu-tdx-taiwan-mcp,,,,,api_key,stdio,failed,2026-12-22
+Temp Mail,io-temp-mail-temp-mail,https://clauderules.net/mcp/io-temp-mail-temp-mail,,,,,unknown,remote-http,failed,2026-12-22
+Terraform,hashicorp-terraform-mcp-server,https://clauderules.net/mcp/hashicorp-terraform-mcp-server,,,,,unknown,,failed,2026-12-22
+There's An AI For That,com-theresanaiforthat-taaft,https://clauderules.net/mcp/com-theresanaiforthat-taaft,,,,,unknown,remote-http,failed,2026-12-22
+tiktok,com-scraptik-tiktok,https://clauderules.net/mcp/com-scraptik-tiktok,,,,,unknown,remote-http,failed,2026-12-22
+tlly,dev-tlly-tlly,https://clauderules.net/mcp/dev-tlly-tlly,,,,,unknown,remote-http,failed,2026-12-22
 topoteretes/cognee,topoteretes-cognee,https://clauderules.net/mcp/topoteretes-cognee,,,,,api_key,stdio,failed,2026-12-22
+TTSForFree,io-github-calmnguyen-ttsforfree,https://clauderules.net/mcp/io-github-calmnguyen-ttsforfree,,,,,unknown,remote-http,failed,2026-12-22
+twinfield,com-iwebdevelopment-twinfield,https://clauderules.net/mcp/com-iwebdevelopment-twinfield,,,,,unknown,remote-http,failed,2026-12-22
+Twinmotion MCP,io-scanbimlabs-twinmotion-mcp,https://clauderules.net/mcp/io-scanbimlabs-twinmotion-mcp,,,,,unknown,remote-http,failed,2026-12-22
 txn2/kubefwd,txn2-kubefwd,https://clauderules.net/mcp/txn2-kubefwd,,,,,unknown,stdio,failed,2026-12-22
 TypeScript MCP SDK,typescript-mcp-sdk,https://clauderules.net/mcp/typescript-mcp-sdk,,,,,unknown,stdio,failed,2026-12-22
+UberLLM,dev-uberllm-mcp,https://clauderules.net/mcp/dev-uberllm-mcp,,,,,unknown,remote-http,failed,2026-12-22
+Unblocked,com-getunblocked-unblocked-mcp,https://clauderules.net/mcp/com-getunblocked-unblocked-mcp,,,,,unknown,remote-http,failed,2026-12-22
+UniFi Gateway,io-github-pete-builds-unifi,https://clauderules.net/mcp/io-github-pete-builds-unifi,,,,,api_key,,failed,2026-12-22
+UniFi Network (unifi-mcp),io-github-mattoddie-unifi-mcp,https://clauderules.net/mcp/io-github-mattoddie-unifi-mcp,,,,,api_key,,failed,2026-12-22
+Unity-MCP,ivanmurzak-unity-mcp,https://clauderules.net/mcp/ivanmurzak-unity-mcp,,,,,unknown,,failed,2026-12-22
+unpaywall,io-github-smaboundless-unpaywall,https://clauderules.net/mcp/io-github-smaboundless-unpaywall,,,,,api_key,stdio,failed,2026-12-22
+Unslop,io-github-0design-unslop,https://clauderules.net/mcp/io-github-0design-unslop,,,,,unknown,remote-http,failed,2026-12-22
+uplika,com-uplika-uplika,https://clauderules.net/mcp/com-uplika-uplika,,,,,unknown,remote-http,failed,2026-12-22
+US Code Federal Statutes,io-ecfr-uscode,https://clauderules.net/mcp/io-ecfr-uscode,,,,,unknown,remote-http,failed,2026-12-22
+UTMKit,co-utmkit-mcp,https://clauderules.net/mcp/co-utmkit-mcp,,,,,unknown,remote-http,failed,2026-12-22
 vectorize-io/hindsight,vectorize-io-hindsight,https://clauderules.net/mcp/vectorize-io-hindsight,,,,,api_key,stdio,failed,2026-12-22
 ViewMade,viewmade-k81r,https://clauderules.net/mcp/viewmade-k81r,,,,,unknown,,failed,2026-12-22
-Desktop Commander,wonderwhy-er-desktopcommandermcp,https://clauderules.net/mcp/wonderwhy-er-desktopcommandermcp,,,,,unknown,stdio,failed,2026-12-22
+WhatsApp Web MCP Server,io-github-mario-andreschak-mcp-whatsapp-web,https://clauderules.net/mcp/io-github-mario-andreschak-mcp-whatsapp-web,,,,,api_key,stdio,failed,2026-12-22
+Work IQ Word MCP Server,com-microsoft-workiq-wordserver,https://clauderules.net/mcp/com-microsoft-workiq-wordserver,,,,,unknown,remote-http,failed,2026-12-22
+Workstream,io-github-ahmad-codex-workstream-mcp,https://clauderules.net/mcp/io-github-ahmad-codex-workstream-mcp,,,,,api_key,,failed,2026-12-22
+xmp4 — Semantic code knowledge for your stack,ai-example4-xmp4,https://clauderules.net/mcp/ai-example4-xmp4,,,,,unknown,remote-http,failed,2026-12-22
